@@ -1,0 +1,130 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: network-security-platform
+  
+  # Servlet Configuration
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+      file-size-threshold: 2KB
+  
+  # MySQL Configuration
+  datasource:
+    url: jdbc:mysql://localhost:3306/learning_platform?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true&characterEncoding=utf8&useUnicode=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 300000
+      connection-timeout: 20000
+  
+  # JPA Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+  
+  # Neo4j Configuration
+  neo4j:
+    uri: bolt://localhost:7687
+    authentication:
+      username: neo4j
+      password: neo4j123
+  
+  # Redis Configuration
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: 
+      database: 0
+      timeout: 10000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: -1ms
+
+# JWT Configuration
+jwt:
+  secret: bmV0d29ya3NlY3VyaXR5bGVhcm5pbmdwbGF0Zm9ybXNlY3JldGtleTIwMjR2ZXJ5bG9uZ3NlY3JldGtleQ==
+  expiration: 86400000  # 24 hours in milliseconds
+
+# AI Service Configuration
+ai:
+  qwen:
+    api-key: sk-daddea9e435149fd95ba0386d64b7d53
+    base-url: https://dashscope.aliyuncs.com/compatible-mode
+    model: qwen-plus
+    temperature: 0.3
+    max-tokens: 2000
+    connect-timeout: 30
+    read-timeout: 120
+    write-timeout: 60
+  baidu:
+    api-key: ${BAIDU_AI_API_KEY:your-api-key}
+    secret-key: ${BAIDU_AI_SECRET_KEY:your-secret-key}
+    base-url: https://aip.baidubce.com
+
+# File Upload Configuration
+file:
+  upload:
+    path: ./uploads
+    max-size: 10MB
+    allowed-types: pdf,doc,docx,png,jpg,jpeg,gif
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.learning.platform: DEBUG
+    org.springframework.security: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# Springdoc OpenAPI Configuration
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+    operations-sorter: method
+    tags-sorter: alpha
+    display-request-duration: true
+    doc-expansion: none
+    default-models-expand-depth: 1
+    default-model-expand-depth: 1
+  show-actuator: false
+  group-configs:
+    - group: 认证管理
+      paths-to-match: /api/v1/auth/**
+    - group: 用户管理
+      paths-to-match: /api/v1/users/**
+    - group: 课程管理
+      paths-to-match: /api/v1/courses/**, /api/v1/chapters/**
+    - group: 知识图谱
+      paths-to-match: /api/v1/knowledge-graph/**
+    - group: 实验管理
+      paths-to-match: /api/v1/experiments/**
+    - group: AI评测
+      paths-to-match: /api/v1/ai-assessment/**
+    - group: 个性化推荐
+      paths-to-match: /api/v1/personalization/**
+    - group: 数据分析
+      paths-to-match: /api/v1/data-analysis/**

@@ -1,0 +1,285 @@
+{
+  "computer-networks": {
+    "ch1": [
+      {
+        "type": "single",
+        "year": "2021",
+        "question": "在TCP/IP参考模型中，由传输层相邻的下一层实现的主要功能是（）。",
+        "options": {"A": "对话管理", "B": "路由选择", "C": "端到端报文段传输", "D": "结点到结点流量控制"},
+        "answer": "B",
+        "analysis": "TCP/IP网际层主要负责路由选择与转发。"
+      },
+      {
+        "type": "single",
+        "year": "2022",
+        "question": "在ISO/OSI参考模型中，实现两个相邻结点间流量控制功能的是（）。",
+        "options": {"A": "物理层", "B": "数据链路层", "C": "网络层", "D": "传输层"},
+        "answer": "B",
+        "analysis": "相邻结点间流量控制由数据链路层实现。"
+      }
+    ],
+    "ch2": [
+      {
+        "type": "single",
+        "year": "2022",
+        "question": "在一条带宽为200kHz的无噪声信道上，采用4个幅值ASK调制时最大数据速率是（）。",
+        "options": {"A": "200 kbps", "B": "400 kbps", "C": "800 kbps", "D": "1600 kbps"},
+        "answer": "C",
+        "analysis": "奈奎斯特定理：2Wlog2V=800kbps。"
+      },
+      {
+        "type": "single",
+        "question": "以下哪种传输介质带宽最高？",
+        "options": {"A": "双绞线", "B": "同轴电缆", "C": "光纤", "D": "无线电波"},
+        "answer": "C",
+        "analysis": "光纤具有最高带宽和抗干扰能力。"
+      }
+    ],
+    "ch3": [
+      {
+        "type": "single",
+        "year": "2023",
+        "question": "帧序号3比特时，停等/GBN/SR最大利用率关系最可能是（）。",
+        "options": {"A": "U1≤U2≤U3", "B": "U1≤U3≤U2", "C": "U2≤U3≤U1", "D": "U3≤U2≤U1"},
+        "answer": "B",
+        "analysis": "GBN窗口可更大，通常利用率最高，其次SR，最后停等。"
+      },
+      {
+        "type": "single",
+        "question": "数据链路层主要功能是（）。",
+        "options": {"A": "路由选择", "B": "帧同步与差错控制", "C": "端到端传输", "D": "应用服务"},
+        "answer": "B",
+        "analysis": "链路层负责帧同步、差错控制、流量控制等。"
+      }
+    ],
+    "ch4": [
+      {
+        "type": "single",
+        "year": "2022",
+        "question": "主机IP为183.80.72.48，子网掩码255.255.192.0，其网络地址是（）。",
+        "options": {"A": "183.80.0.0", "B": "183.80.64.0", "C": "183.80.72.0", "D": "183.80.192.0"},
+        "answer": "B",
+        "analysis": "第三字节72与192按位与得到64。"
+      },
+      {
+        "type": "single",
+        "question": "路由器工作在OSI模型哪一层？",
+        "options": {"A": "物理层", "B": "数据链路层", "C": "网络层", "D": "传输层"},
+        "answer": "C",
+        "analysis": "路由器基于网络层地址进行转发。"
+      }
+    ],
+    "ch5": [
+      {
+        "type": "single",
+        "year": "2021",
+        "question": "客户端先发FIN，之后收到服务器FIN并回ACK后，客户端状态是（）。",
+        "options": {"A": "CLOSE_WAIT", "B": "TIME_WAIT", "C": "FIN_WAIT_1", "D": "FIN_WAIT_2"},
+        "answer": "B",
+        "analysis": "四次挥手中客户端在回最后ACK后进入TIME_WAIT。"
+      },
+      {
+        "type": "single",
+        "question": "TCP协议提供哪类服务？",
+        "options": {"A": "无连接不可靠", "B": "面向连接可靠", "C": "无连接可靠", "D": "面向连接不可靠"},
+        "answer": "B",
+        "analysis": "TCP通过确认重传等机制提供可靠传输。"
+      }
+    ],
+    "ch6": [
+      {
+        "type": "single",
+        "year": "2022",
+        "question": "HTTP/1.1持久连接下，访问一个html(1MSS)+图片(3MSS)最少约需（RTT=10ms）。",
+        "options": {"A": "30 ms", "B": "40 ms", "C": "50 ms", "D": "60 ms"},
+        "answer": "B",
+        "analysis": "典型分析下约4个RTT，总计40ms。"
+      },
+      {
+        "type": "single",
+        "question": "DNS主要功能是（）。",
+        "options": {"A": "文件传输", "B": "域名解析", "C": "邮件传输", "D": "远程登录"},
+        "answer": "B",
+        "analysis": "DNS将域名解析为IP地址。"
+      }
+    ]
+  },
+  "information-security": {
+    "ch1": [
+      {
+        "type": "single",
+        "question": "信息安全CIA三元组是（）。",
+        "options": {"A": "机密性、完整性、可用性", "B": "认证、授权、审计", "C": "机密性、可追溯性、可用性", "D": "身份、权限、日志"},
+        "answer": "A",
+        "analysis": "CIA分别是Confidentiality/Integrity/Availability。"
+      },
+      {
+        "type": "single",
+        "question": "以下哪项属于被动攻击？",
+        "options": {"A": "重放攻击", "B": "流量分析与窃听", "C": "拒绝服务", "D": "数据篡改"},
+        "answer": "B",
+        "analysis": "被动攻击以监听分析为主。"
+      }
+    ],
+    "ch2": [
+      {
+        "type": "single",
+        "question": "凯撒密码属于（）。",
+        "options": {"A": "置换密码", "B": "代换密码", "C": "流密码", "D": "分组密码"},
+        "answer": "B",
+        "analysis": "凯撒密码是经典单表代换密码。"
+      },
+      {
+        "type": "single",
+        "question": "古典密码分析最常见方法之一是（）。",
+        "options": {"A": "差分分析", "B": "线性分析", "C": "频率分析", "D": "分解质因数"},
+        "answer": "C",
+        "analysis": "频率分析利用统计规律破解。"
+      }
+    ],
+    "ch3": [
+      {
+        "type": "single",
+        "question": "AES属于（）。",
+        "options": {"A": "非对称加密", "B": "哈希算法", "C": "对称分组密码", "D": "数字签名"},
+        "answer": "C",
+        "analysis": "AES是对称分组密码算法。"
+      },
+      {
+        "type": "single",
+        "question": "以下模式中支持并行加密的是（）。",
+        "options": {"A": "CBC", "B": "CFB", "C": "CTR", "D": "PCBC"},
+        "answer": "C",
+        "analysis": "CTR模式天然支持并行。"
+      }
+    ],
+    "ch4": [
+      {
+        "type": "single",
+        "question": "RSA安全性主要依赖（）。",
+        "options": {"A": "离散对数困难", "B": "哈希碰撞困难", "C": "大整数分解困难", "D": "格问题困难"},
+        "answer": "C",
+        "analysis": "经典RSA基于大整数分解困难性。"
+      },
+      {
+        "type": "single",
+        "question": "数字签名主要提供（）。",
+        "options": {"A": "机密性", "B": "完整性与不可否认性", "C": "仅可用性", "D": "仅匿名性"},
+        "answer": "B",
+        "analysis": "签名可验证来源与完整性。"
+      }
+    ],
+    "ch5": [
+      {
+        "type": "single",
+        "question": "Hash函数安全属性通常不包括（）。",
+        "options": {"A": "原像抗性", "B": "第二原像抗性", "C": "抗碰撞性", "D": "可逆性"},
+        "answer": "D",
+        "analysis": "安全哈希应不可逆。"
+      },
+      {
+        "type": "single",
+        "question": "HMAC相对普通Hash的优势是（）。",
+        "options": {"A": "无需密钥", "B": "提供基于密钥的认证", "C": "一定更快", "D": "可替代加密"},
+        "answer": "B",
+        "analysis": "HMAC引入密钥用于认证。"
+      }
+    ],
+    "ch6": [
+      {
+        "type": "single",
+        "question": "多因素认证中“你知道的”通常是（）。",
+        "options": {"A": "口令", "B": "UKey", "C": "指纹", "D": "人脸"},
+        "answer": "A",
+        "analysis": "口令属于知识因子。"
+      },
+      {
+        "type": "single",
+        "question": "挑战应答机制核心作用是（）。",
+        "options": {"A": "提高带宽", "B": "证明掌握秘密并防重放", "C": "隐藏IP", "D": "压缩数据"},
+        "answer": "B",
+        "analysis": "挑战值可抵御重放。"
+      }
+    ],
+    "ch7": [
+      {
+        "type": "single",
+        "question": "PFS体现为（）。",
+        "options": {"A": "证书长期有效", "B": "长期密钥泄露不解密历史会话", "C": "口令更长", "D": "使用对称加密"},
+        "answer": "B",
+        "analysis": "前向安全保障历史会话机密性。"
+      },
+      {
+        "type": "single",
+        "question": "OCSP主要作用是（）。",
+        "options": {"A": "加密邮件正文", "B": "在线查询证书状态", "C": "分发会话密钥", "D": "替代TLS握手"},
+        "answer": "B",
+        "analysis": "OCSP用于实时查询吊销状态。"
+      }
+    ],
+    "ch8": [
+      {
+        "type": "single",
+        "question": "IPSec中负责机密性的协议通常是（）。",
+        "options": {"A": "AH", "B": "ESP", "C": "ARP", "D": "ICMP"},
+        "answer": "B",
+        "analysis": "ESP可提供加密。"
+      },
+      {
+        "type": "single",
+        "question": "IPSec隧道模式常用于（）。",
+        "options": {"A": "主机到主机应用通信", "B": "网关到网关VPN", "C": "本地回环", "D": "DNS解析"},
+        "answer": "B",
+        "analysis": "隧道模式适合站点到站点。"
+      }
+    ],
+    "ch9": [
+      {
+        "type": "single",
+        "question": "TLS握手主要目标不包括（）。",
+        "options": {"A": "协商密码套件", "B": "认证对端", "C": "生成会话密钥", "D": "压缩应用数据"},
+        "answer": "D",
+        "analysis": "握手核心是认证与密钥协商。"
+      },
+      {
+        "type": "single",
+        "question": "HTTPS本质是（）。",
+        "options": {"A": "HTTP over UDP", "B": "HTTP over TLS", "C": "FTP over TLS", "D": "SMTP over TLS"},
+        "answer": "B",
+        "analysis": "HTTPS即TLS保护下的HTTP。"
+      }
+    ],
+    "ch10": [
+      {
+        "type": "single",
+        "question": "PGP常采用的加密方式是（）。",
+        "options": {"A": "仅对称", "B": "仅非对称", "C": "混合加密", "D": "仅哈希"},
+        "answer": "C",
+        "analysis": "通常公钥加密会话密钥，对称加密正文。"
+      },
+      {
+        "type": "single",
+        "question": "S/MIME主要依赖（）。",
+        "options": {"A": "DNSSEC", "B": "PKI证书体系", "C": "区块链签名", "D": "口令学"},
+        "answer": "B",
+        "analysis": "基于X.509证书体系。"
+      }
+    ],
+    "ch11": [
+      {
+        "type": "single",
+        "question": "SET双重签名主要目的之一是（）。",
+        "options": {"A": "降低延迟", "B": "分离订单与支付信息可见性", "C": "替代证书", "D": "取消加密"},
+        "answer": "B",
+        "analysis": "兼顾关联校验与隐私隔离。"
+      },
+      {
+        "type": "single",
+        "question": "Token化技术主要作用是（）。",
+        "options": {"A": "替代真实敏感数据传输", "B": "提升CPU频率", "C": "压缩图片", "D": "替代TLS证书"},
+        "answer": "A",
+        "analysis": "用令牌替代敏感信息，降低泄露风险。"
+      }
+    ]
+  }
+}

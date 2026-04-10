@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  
+  # Disable Neo4j for tests
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.neo4j.Neo4jDataAutoConfiguration
+      - org.springframework.boot.autoconfigure.neo4j.Neo4jAutoConfiguration
+  
+  # Disable Redis for tests
+  data:
+    redis:
+      repositories:
+        enabled: false
+
+jwt:
+  secret: dGVzdC1zZWNyZXQta2V5LWZvci1uZXR3b3JrLXNlY3VyaXR5LXBsYXRmb3JtLXRlc3Rpbmc=
+  expiration: 86400000
+
+logging:
+  level:
+    root: WARN
+    com.learning.platform: DEBUG
